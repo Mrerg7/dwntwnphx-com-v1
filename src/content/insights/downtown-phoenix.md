@@ -18,4 +18,4 @@ Use it for infill and downtown development, arts and First Fridays programming, 
 
 ## Acquisition
 
-dwntwnphx.com is offered at **$50,000** via licensed escrow with a registrar push and written bill of sale. [Start the acquisition](/#acquisition).
+dwntwnphx.com is offered for acquisition (serious offers considered) via escrow chosen by buyer and seller with a registrar push and written bill of sale. [Start the acquisition](/#acquisition).

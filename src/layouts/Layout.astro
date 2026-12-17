@@ -14,8 +14,8 @@ const POSTER =
   'https://customer-wa9cpywo3l4jte5c.cloudflarestream.com/383458c49ff6354e94960a42d7761cc3/thumbnails/thumbnail.jpg?time=&height=600';
 
 const {
-  title = 'dwntwnphx.com | Premium Domain for Sale | Downtown Phoenix DTPHX — $50,000',
-  description = 'Buy dwntwnphx.com — the premium downtown-first domain for Downtown Phoenix (DTPHX). Sister to phxdwntwn.com. Offered at $50,000 via secure escrow. Inquire today.',
+  title = 'dwntwnphx.com | Domain for Sale | Downtown Phoenix DTPHX',
+  description = 'Buy dwntwnphx.com — the premium downtown-first domain for Downtown Phoenix (DTPHX). Sister to phxdwntwn.com. Serious offers considered via secure escrow. Inquire today.',
   ogImage = POSTER,
   canonical = 'https://dwntwnphx.com/',
   robots = 'index, follow, max-image-preview:large, max-snippet:-1',
@@ -119,21 +119,11 @@ const siteName = 'dwntwnphx.com';
     })} />
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "Product",
-      "name": "dwntwnphx.com",
-      "description": "Downtown-first premium domain for Downtown Phoenix. Sister to phxdwntwn.com.",
-      "url": "https://dwntwnphx.com",
-      "image": ogImage,
-      "brand": { "@type": "Brand", "name": "dwntwnphx.com" },
-      "offers": {
-        "@type": "Offer",
-        "url": "https://dwntwnphx.com/#acquisition",
-        "price": "50000",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock",
-        "itemCondition": "https://schema.org/NewCondition",
-        "seller": { "@type": "Organization", "name": "Desert Rich", "email": "sales@desertrich.com" }
-      }
+      "@graph": [
+        { "@type": "WebSite", "@id": "https://dwntwnphx.com/#website", "url": "https://dwntwnphx.com/", "name": "dwntwnphx.com" },
+        { "@type": "WebPage", "@id": "https://dwntwnphx.com/#webpage", "url": "https://dwntwnphx.com/", "name": "dwntwnphx.com — Domain for Sale", "isPartOf": { "@id": "https://dwntwnphx.com/#website" } },
+        { "@type": "Thing", "name": "dwntwnphx.com", "url": "https://dwntwnphx.com/", "description": "Downtown Phoenix domain name for sale. Serious offers considered." }
+      ]
     })} />
   </head>
   <body class="min-h-screen flex flex-col">
